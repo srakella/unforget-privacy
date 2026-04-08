@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Unforget</title>
+  <style>
+    :root {
+      --accent: #4F46E5;
+      --text: #1a1a1a;
+      --muted: #6b7280;
+      --border: #e5e7eb;
+      --bg: #ffffff;
+      --surface: #f9fafb;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --text: #f3f4f6;
+        --muted: #9ca3af;
+        --border: #374151;
+        --bg: #111827;
+        --surface: #1f2937;
+      }
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+      padding: 0 16px;
+    }
+    .wrapper { max-width: 680px; margin: 0 auto; padding: 56px 0 80px; }
+    .badge {
+      display: inline-flex; align-items: center; gap: 8px;
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: 999px; padding: 6px 14px;
+      font-size: 13px; color: var(--muted); margin-bottom: 32px;
+    }
+    .badge span { width: 8px; height: 8px; border-radius: 50%; background: var(--accent); }
+    h1 { font-size: 32px; font-weight: 700; letter-spacing: -0.5px; margin-bottom: 8px; }
+    .updated { color: var(--muted); font-size: 14px; margin-bottom: 48px; }
+    h2 {
+      font-size: 18px; font-weight: 600; margin: 40px 0 12px;
+      padding-bottom: 8px; border-bottom: 1px solid var(--border);
+    }
+    h3 { font-size: 15px; font-weight: 600; margin: 24px 0 8px; color: var(--accent); }
+    p { margin-bottom: 12px; font-size: 15px; }
+    ul { padding-left: 20px; margin-bottom: 12px; }
+    li { font-size: 15px; margin-bottom: 6px; }
+    table { width: 100%; border-collapse: collapse; margin: 16px 0; font-size: 14px; }
+    th {
+      text-align: left; padding: 10px 14px;
+      background: var(--surface); border: 1px solid var(--border);
+      font-weight: 600; font-size: 13px; color: var(--muted); text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+    td { padding: 10px 14px; border: 1px solid var(--border); vertical-align: top; }
+    tr:nth-child(even) td { background: var(--surface); }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .contact-box {
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: 12px; padding: 20px 24px; margin-top: 16px;
+    }
+    .contact-box p { margin: 0; font-size: 15px; }
+    footer {
+      margin-top: 56px; padding-top: 24px; border-top: 1px solid var(--border);
+      font-size: 13px; color: var(--muted); text-align: center;
+    }
+  </style>
+</head>
+<body>
+<div class="wrapper">
+
+  <div class="badge"><span></span>Legal</div>
+  <h1>Privacy Policy</h1>
+  <p class="updated">Last updated: April 2026</p>
+
+  <p>Unforget ("we", "our", or "the app") is a personal household restocking app that helps you track what you buy and reminds you before you run out. This policy explains what data we collect, how we use it, and your rights.</p>
+
+  <h2>What We Collect</h2>
+
+  <h3>Data you provide</h3>
+  <ul>
+    <li><strong>Receipt images</strong> — photos you take or select for scanning. These are sent to our server for processing and are not stored after the response is returned.</li>
+    <li><strong>Item names and prices</strong> — extracted from your receipts and stored locally on your device and in your personal iCloud account.</li>
+    <li><strong>Store names and locations</strong> — stores you manually add for geofence reminders. Coordinates are stored locally and in iCloud.</li>
+  </ul>
+
+  <h3>Data collected automatically</h3>
+  <ul>
+    <li><strong>Device identifier (IDFV)</strong> — Apple's "identifier for vendor", a random ID that resets when you uninstall the app. Used only to enforce per-device scan limits and prevent abuse. Never linked to your name, email, or Apple ID.</li>
+    <li><strong>Subscription tier</strong> — whether you are on the free, Personal, or Pro plan. Sent with each scan request to apply the correct rate limit.</li>
+    <li><strong>Usage counters</strong> — how many scans you have performed, stored in our database associated with your device identifier only.</li>
+  </ul>
+
+  <h3>Location data</h3>
+  <ul>
+    <li><strong>When in use</strong> — used to show stores near your current location when you add a geofence.</li>
+    <li><strong>Background (optional)</strong> — if you enable Proximity Reminders, the app monitors geofence regions around your saved stores using Apple's region monitoring, not continuous GPS. Your coordinates are never sent to our servers.</li>
+  </ul>
+
+  <h2>How We Use Your Data</h2>
+  <table>
+    <tr><th>Data</th><th>Purpose</th></tr>
+    <tr><td>Receipt images</td><td>Processed by Google Gemini AI to extract items and prices</td></tr>
+    <tr><td>Item and purchase history</td><td>Shown in the app to predict restocking dates</td></tr>
+    <tr><td>Device identifier</td><td>Enforce scan quotas; prevent API abuse</td></tr>
+    <tr><td>Store locations</td><td>Trigger on-device geofence reminders</td></tr>
+    <tr><td>Subscription status</td><td>Unlock higher scan limits</td></tr>
+  </table>
+  <p>We do not use your data for advertising, profiling, or any purpose beyond operating the app.</p>
+
+  <h2>Third-Party Services</h2>
+  <ul>
+    <li><strong>Google Gemini AI</strong> — Receipt images are transmitted to Google's Gemini API for text extraction. <a href="https://policies.google.com/privacy" target="_blank">Google's privacy policy</a> applies.</li>
+    <li><strong>Apple iCloud / CloudKit</strong> — Your item data syncs across your devices using Apple's CloudKit. <a href="https://www.apple.com/legal/privacy" target="_blank">Apple's privacy policy</a> applies.</li>
+    <li><strong>Google Cloud (Cloud Run + Firestore)</strong> — Our receipt processing server runs on Google Cloud. Per-device usage counters are stored in Firestore. No personally identifiable information is stored — only your device identifier and scan counts.</li>
+  </ul>
+
+  <h2>Data Storage and Retention</h2>
+  <ul>
+    <li><strong>On-device:</strong> Item history, receipts, and store locations are stored locally using Apple's SwiftData and sync via iCloud. Deleting the app removes this data.</li>
+    <li><strong>Our server (Firestore):</strong> Only your device identifier and scan counters are stored. Automatically deleted after 90 days of inactivity.</li>
+    <li><strong>Receipt images:</strong> Not stored on our server. Processed in memory and discarded immediately after the API response is sent.</li>
+  </ul>
+
+  <h2>Children's Privacy</h2>
+  <p>Unforget is not directed at children under 13. We do not knowingly collect personal information from children under 13. If you believe your child has used the app, contact us and we will delete any associated data.</p>
+
+  <h2>Your Rights</h2>
+  <p>You may request deletion of your device's usage data at any time by contacting us. Because we store only a device identifier (not your name or email), you will need to provide your device's IDFV, which you can find under <strong>Settings → About</strong> in the app.</p>
+  <p>You can delete all on-device data at any time using <strong>Settings → Reset All Data</strong> inside the app.</p>
+
+  <h2>Changes to This Policy</h2>
+  <p>We will update this page if our data practices change. Continued use of the app after changes constitutes acceptance of the updated policy. For significant changes we will notify users through an in-app message.</p>
+
+  <h2>Contact</h2>
+  <div class="contact-box">
+    <p>Questions or data deletion requests: <a href="mailto:akellasravankumar@gmail.com">akellasravankumar@gmail.com</a></p>
+  </div>
+
+  <footer>
+    Unforget is an independent app, not affiliated with Apple Inc.
+  </footer>
+
+</div>
+</body>
+</html>
